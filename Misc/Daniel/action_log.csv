@@ -15,3 +15,14 @@ time_utc,app,action,details
 2026-11-15 07:14,Firefox,close_tab,wikipedia.org
 2026-11-15 07:15,Joplin,move_to_trash,"Discord login"
 2026-11-15 07:18,ADB,acquisition,ext2 (adb pull + SHA-256)
+2026-11-30 05:24,Android,settings,"Notification history turned on"
+2026-11-30 05:26,Firefox,download,dummy.pdf from w3.org
+2026-11-30 05:29,Joplin,create_todo_alarm,"Steam recovery codes R7K2-9XQ4 (alarm scheduled 05:29:45, from log.sqlite)"
+2026-11-30 05:33,Joplin,permanent_delete,"Steam recovery codes R7K2-9XQ4 and Discord login (05:33:28, from log.sqlite)"
+2026-11-30 05:35,Firefox,clear_history,"History > Delete > Everything"
+2026-11-30 05:36,Android,reboot,adb reboot
+2026-11-30 05:38,ADB,acquisition,full3 (tar of system + Firefox + Joplin, SHA-256)
+2026-11-30 05:47,Firefox,download,"dummy(2).pdf (notification 05:47:45)"
+2026-11-30 05:50,Joplin,create_todo_alarm,"Notification test - Steam codes (notification 05:50:25)"
+2026-11-30 06:18,Firefox,private_browsing,"example.org and en.wikipedia.org/wiki/Steam_(service) in private tabs, then closed"
+2026-11-30 06:24,ADB,acquisition,full4 (tar of notification history + usage stats + Firefox, SHA-256)
