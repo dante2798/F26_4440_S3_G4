@@ -1,19 +1,24 @@
 # Turn Discord's telemetry_ring.db into a readable activity timeline.
 # Works on a throw-away copy (opening the database can merge its -wal file).
+# INTEGRATION COPY: adds friend-request labels and an -OutCsv option.
+# NOTE: logout wipes this log, so pull the Discord data BEFORE logging out.
 # Usage:
+#   powershell -ExecutionPolicy Bypass -File integration\scripts\Export-DiscordTelemetry.ps1 -Stage attacker_after -Root <extracted>\com.discord -OutCsv integration\output\attacker_telemetry.csv
 #   powershell -ExecutionPolicy Bypass -File scripts\Export-DiscordTelemetry.ps1 -Stage testing
 #   (optional) -From "2026-11-24 07:20" -To "2026-11-24 07:50"   (UTC)  -All  (keep every event)
 param(
     [Parameter(Mandatory)][string]$Stage,      # login / testing / logout ... (folder emu_discord_after_<Stage>)
     [string]$From = '', [string]$To = '',       # UTC range filter, "yyyy-MM-dd HH:mm"
     [switch]$All,                               # include events without a plain-language label
-    [string]$Root = ''                          # app folder to read instead, e.g. work_phone\03_after_send\com.discord
+    [string]$Root = '',                         # app folder to read instead, e.g. work_attacker\discord_02_after\com.discord
+    [string]$OutCsv = ''                        # INTEGRATION: where to save the CSV (default work\telemetry_<Stage>.csv)
 )
 $ErrorActionPreference = 'Stop'
 $src = if ($Root) { Join-Path $Root 'databases\telemetry_ring.db' } else { "emu_discord_after_$Stage\databases\telemetry_ring.db" }
 if (-not (Test-Path $src)) { throw "Not found: $src" }
 
-$tmp = "work\query_telemetry_$Stage"
+# throw-away copy in the user's temp folder (opening the database can merge its -wal file)
+$tmp = Join-Path $env:TEMP "query_telemetry_$Stage"
 if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
 New-Item -ItemType Directory $tmp -Force | Out-Null
 Copy-Item "$src*" $tmp
@@ -42,6 +47,11 @@ function Get-Label($e) {
             '^POST /auth/login'                      { return 'Logged in' }
             '^POST /auth/logout'                     { return 'Logged out' }
             '^GET /users/#/profile$'                 { return 'Viewed a user profile' }
+            # added for the integration scenario (friend request between attacker and victim)
+            '^POST /users/@me/relationships$'        { return 'Sent a friend request' }
+            '^PUT /users/@me/relationships/#$'       { return 'Sent or accepted a friend request' }
+            '^DELETE /users/@me/relationships/#$'    { return 'Removed a friend / cancelled a request' }
+            '^GET /users/@me/relationships$'         { return 'Loaded friends list' }
             default                                  { return $null }
         }
     }
@@ -87,7 +97,8 @@ foreach ($r in $out) {
     $final += $r; $prev = $r
 }
 
-$csv = "work\telemetry_$Stage.csv"
+$csv = if ($OutCsv) { $OutCsv } else { "work\telemetry_$Stage.csv" }
+$dir = Split-Path $csv -Parent; if ($dir -and -not (Test-Path $dir)) { New-Item -ItemType Directory $dir -Force | Out-Null }
 $final | Select-Object utc, local_time, action, detail | Export-Csv $csv -NoTypeInformation -Encoding UTF8
 $final | Format-Table local_time, utc, action -AutoSize
 "$($final.Count) events saved to $csv (local time = this PC's time zone)."
