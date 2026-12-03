@@ -1,0 +1,12 @@
+time_utc,event,details,tool,source
+2026-12-02 02:29:14,profile_edit_page_opened,Steam profile edit page was loaded (cached),decode_webview_cache.py,com.valvesoftware.android.steam.community/cache/WebView/Default/HTTP Cache/Cache_Data/164e5b294579f51c_0
+2026-12-02 02:33:39,steam_auth_changed,Clearing cookies (auth changed),log file,com.valvesoftware.android.steam.community/files/previous.txt
+2026-12-02 02:33:39,steam_auth_changed,Set 7 cookies across 7 sites,log file,com.valvesoftware.android.steam.community/files/previous.txt
+2026-12-02 02:33:40,steam_auth_changed,Set 35 cookies across 7 sites,log file,com.valvesoftware.android.steam.community/files/previous.txt
+2026-12-02 02:33:44,profile_name_logged,profile name HACKED Cat 007,log file,com.valvesoftware.android.steam.community/files/previous.txt
+2026-12-02 02:55:10,steam_auth_changed,Clearing cookies (auth changed),log file,com.valvesoftware.android.steam.community/files/current.txt
+2026-12-02 02:55:10,login_cookie_set,steamLoginSecure login cookie set for 7 Steam sites,sqlite3,com.valvesoftware.android.steam.community/app_webview/Default/Cookies
+2026-12-02 02:55:11,steam_auth_changed,Set 7 cookies across 7 sites,log file,com.valvesoftware.android.steam.community/files/current.txt
+2026-12-02 02:55:11,steam_auth_changed,Set 35 cookies across 7 sites,log file,com.valvesoftware.android.steam.community/files/current.txt
+2026-12-02 02:55:11,account_in_storage,"logged-in session stored in AuthContext_1 (xwhitepearl); refresh and access tokens present, values not read",sqlite3,com.valvesoftware.android.steam.community/databases/RKStorage
+2026-12-02 02:55:14,profile_name_logged,profile name HACKED Cat 007,log file,com.valvesoftware.android.steam.community/files/current.txt

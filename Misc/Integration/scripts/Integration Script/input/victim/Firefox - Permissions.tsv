@@ -1,0 +1,15 @@
+﻿Modification Timestamp	Origin Site	Permission Type	Status	Expiration Timestamp
+2026-12-02 02:20:09+00:00	https://www.bbc.com	autoplay-media-audible	Block	
+2026-12-02 02:20:09+00:00	https://www.bbc.com	autoplay-media-inaudible	Allow	
+2026-12-02 02:20:28+00:00	https://en.wikipedia.org	autoplay-media-audible	Block	
+2026-12-02 02:20:28+00:00	https://en.wikipedia.org	autoplay-media-inaudible	Allow	
+2026-12-02 02:20:29+00:00	https://en.wikipedia.org	storageAccessAPI	Allow	2027-01-16 02:20:29+00:00
+2026-12-02 02:20:44+00:00	https://www.google.com	autoplay-media-audible	Block	
+2026-12-02 02:20:44+00:00	https://www.google.com	autoplay-media-inaudible	Allow	
+2026-12-02 02:20:47+00:00	https://www.google.com	geolocation	3	
+2026-12-02 02:20:48+00:00	https://www.google.com	storageAccessAPI	Allow	2027-01-16 02:20:48+00:00
+2026-12-02 02:21:00+00:00	https://www.playstation.com	autoplay-media-audible	Block	
+2026-12-02 02:21:00+00:00	https://www.playstation.com	autoplay-media-inaudible	Allow	
+2026-12-02 02:21:08+00:00	https://store.steampowered.com	storageAccessAPI	Allow	2027-01-16 02:21:08+00:00
+2026-12-02 02:27:31+00:00	https://the-internet.herokuapp.com	storageAccessAPI	Allow	2027-01-16 02:27:31+00:00
+2026-12-02 02:27:37+00:00	https://the-internet.herokuapp.com	highValueIsLoggedIn	Allow	2027-01-01 02:27:37+00:00

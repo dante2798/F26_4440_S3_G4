@@ -1,0 +1,2929 @@
+﻿=== page 4 offset 3567 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgQIFhgREgAiggEKZwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAEAAAIAAIAEAAACEAExRwBAjf9VyRU6DgjYBRIJENW1ufuiNCABKgAyADoAQgmSAQDyAQCAAgNKAFIAWgkqBwjJubr7ojRiDgoHCgVlbi1VUxIDCKQDagIIBA=="
+              }
+}
+
+=== page 4 offset 3500 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3400 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / user_settings_version
+{
+    "id":  "user_settings_version",
+    "version":  17
+}
+
+=== page 5 offset 2586 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577148597105860755",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  67,
+                    "content":  "hi please accept me, I\u0027ll steal your steam account and sell your data :\u003e",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-01T02:25:27.554000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577148597105860755",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  1796178106425
+}
+
+=== page 4 offset 2792 | commit-snapshot | confidence 0.6000 | key: guild_channels / 1577148596648943691
+{
+    "flags_":  0,
+    "guild_id":  null,
+    "id":  "1577148596648943691",
+    "isMessageRequest":  false,
+    "isMessageRequestTimestamp":  null,
+    "isSpam":  false,
+    "lastMessageId":  "1577493584314114162",
+    "name":  "",
+    "nicks":  {
+
+              },
+    "rawRecipients":  [
+                          {
+                              "username":  "victim_test_mob",
+                              "primary_guild":  null,
+                              "id":  "1577147103312875601",
+                              "discriminator":  "0",
+                              "clan":  null,
+                              "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                              "publicFlags":  0,
+                              "avatarDecorationData":  null,
+                              "collectibles":  null,
+                              "globalName":  "daniel",
+                              "displayNameStyles":  null
+                          }
+                      ],
+    "recipients":  [
+                       "1577147103312875601"
+                   ],
+    "recipientFlags":  0,
+    "safetyWarnings":  [
+
+                       ],
+    "type":  1
+}
+
+=== page 4 offset 2510 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / highest_last_message_id
+{
+    "id":  "highest_last_message_id",
+    "versionString":  "1577493584314114162"
+}
+
+=== page 4 offset 2377 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / private_channels_version
+{
+    "id":  "private_channels_version",
+    "versionString":  "1577493584314114162"
+}
+
+=== page 4 offset 2283 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / read_state_version
+{
+    "id":  "read_state_version",
+    "version":  35
+}
+
+=== page 4 offset 1914 | commit-snapshot | confidence 0.6000 | key: read_states / 0-1577148596648943691
+{
+    "channelId":  "1577148596648943691",
+    "type":  0,
+    "_guildId":  null,
+    "_persisted":  true,
+    "_lastMessageId":  "1577493584314114162",
+    "_lastMessageTimestamp":  1796174178914,
+    "_ackMessageId":  "1577493584314114162",
+    "_ackMessageTimestamp":  1796174178914,
+    "ackPinTimestamp":  0,
+    "lastPinTimestamp":  0,
+    "_mentionCount":  0,
+    "flags":  0,
+    "lastViewed":  4354
+}
+
+=== page 4 offset 1593 | commit-snapshot | confidence 0.6000 | key: read_states / 2-1572590575746547862
+{
+    "channelId":  "1572590575746547862",
+    "type":  2,
+    "_guildId":  null,
+    "_persisted":  true,
+    "_lastMessageId":  "1577510057505980416",
+    "_lastMessageTimestamp":  1796178106429,
+    "_ackMessageId":  0,
+    "_ackMessageTimestamp":  1420070400000,
+    "ackPinTimestamp":  0,
+    "lastPinTimestamp":  0,
+    "_mentionCount":  2
+}
+
+=== page 4 offset 3567 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgQIFhgREgAiggEKZwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAEAAAIAAIAEAAACEAExRwBAjf9VyRU6DgjYBRIJENW1ufuiNCABKgAyADoAQgmSAQDyAQCAAgNKAFIAWgkqBwjJubr7ojRiDgoHCgVlbi1VUxIDCKQDagIIBA=="
+              }
+}
+
+=== page 4 offset 3500 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3400 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / user_settings_version
+{
+    "id":  "user_settings_version",
+    "version":  17
+}
+
+=== page 5 offset 2608 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577148597105860755",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "id":  "1577148597105860755",
+                    "type":  67,
+                    "content":  "hi please accept me, I\u0027ll steal your steam account and sell your data :\u003e",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "global_name":  "daniel",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "discriminator":  "0",
+                                   "display_name_styles":  null,
+                                   "public_flags":  0,
+                                   "primary_guild":  null,
+                                   "clan":  null
+                               },
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "pinned":  false,
+                    "tts":  false,
+                    "timestamp":  "2026-12-01T02:25:27.554000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  "1796178109247"
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEiKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAIQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3420 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / user_settings_version
+{
+    "id":  "user_settings_version",
+    "version":  18
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEiKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAIQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3420 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / user_settings_version
+{
+    "id":  "user_settings_version",
+    "version":  18
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEiKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3420 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / user_settings_version
+{
+    "id":  "user_settings_version",
+    "version":  18
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 2510 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / highest_last_message_id
+{
+    "id":  "highest_last_message_id",
+    "versionString":  "1577493584314114162"
+}
+
+=== page 4 offset 2377 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / private_channels_version
+{
+    "id":  "private_channels_version",
+    "versionString":  "1577493584314114162"
+}
+
+=== page 4 offset 2283 | commit-snapshot | confidence 0.6000 | key: non_guild_versions / read_state_version
+{
+    "id":  "read_state_version",
+    "version":  35
+}
+
+=== page 4 offset 1914 | commit-snapshot | confidence 0.6000 | key: read_states / 0-1577148596648943691
+{
+    "channelId":  "1577148596648943691",
+    "type":  0,
+    "_guildId":  null,
+    "_persisted":  true,
+    "_lastMessageId":  "1577493584314114162",
+    "_lastMessageTimestamp":  1796174178914,
+    "_ackMessageId":  "1577493584314114162",
+    "_ackMessageTimestamp":  1796174178914,
+    "ackPinTimestamp":  0,
+    "lastPinTimestamp":  0,
+    "_mentionCount":  0,
+    "flags":  0,
+    "lastViewed":  4354
+}
+
+=== page 4 offset 1593 | commit-snapshot | confidence 0.6000 | key: read_states / 2-1572590575746547862
+{
+    "channelId":  "1572590575746547862",
+    "type":  2,
+    "_guildId":  null,
+    "_persisted":  true,
+    "_lastMessageId":  "1577510057505980416",
+    "_lastMessageTimestamp":  1796178106429,
+    "_ackMessageId":  0,
+    "_ackMessageTimestamp":  1420070400000,
+    "ackPinTimestamp":  0,
+    "lastPinTimestamp":  0,
+    "_mentionCount":  2
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 3520 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  ""
+              }
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 585 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgQIDRgMEgBiWApWCUsgROVKKOMVEksIDBI8wLaP/KI01omC/6I0udGJ/6I0lYuN/6I0ucOz/6I0tPG7/6I0zsOpgKM0872woqM0sfPEoqM03NO6o6M0GP///////////wE="
+              }
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 589 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDRIAYlgKVglLIETlSijjFRJLCA0SPNaJgv+iNLnRif+iNJWLjf+iNLnDs/+iNLTxu/+iNM7DqYCjNPO9sKKjNLHzxKKjNNzTuqOjNJ2xu6SjNBj///////////8B"
+              }
+}
+
+=== page 4 offset 3587 | commit-snapshot | confidence 0.6000 | key: user_settings / 1
+{
+    "id":  1,
+    "value":  {
+                  "proto":  "CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAQAAAgAAgAQAAAJQATFHAECN/1XJFToOCNgFEgkQ1bW5+6I0IAFCCZIBAPIBAIACA1oJKgcIybm6+6I0Yg4KBwoFZW4tVVMSAwikA2oCCAQ="
+              }
+}
+
+=== page 4 offset 589 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDWJYClYJSyBE5Uoo4xUSSwgNEjzWiYL/ojS50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozQY////////////AQ=="
+              }
+}
+
+=== page 5 offset 2584 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577148597105860755",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  67,
+                    "content":  "hi please accept me, I\u0027ll steal your steam account and sell your data :\u003e",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-01T02:25:27.554000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577148597105860755",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 4 offset 3899 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDWJYClYJSyBE5Uoo4xUSSwgNEjzWiYL/ojS50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozQY////////////AQ=="
+              }
+}
+
+=== page 4 offset 178 | commit-snapshot | confidence 0.6000 | key: guild_channels / 1577148596648943691
+{
+    "flags_":  0,
+    "guild_id":  null,
+    "id":  "1577148596648943691",
+    "isMessageRequest":  false,
+    "isMessageRequestTimestamp":  null,
+    "isSpam":  false,
+    "lastMessageId":  "1577493584314114162",
+    "name":  "",
+    "nicks":  {
+
+              },
+    "rawRecipients":  [
+                          {
+                              "username":  "victim_test_mob",
+                              "primary_guild":  null,
+                              "id":  "1577147103312875601",
+                              "discriminator":  "0",
+                              "clan":  null,
+                              "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                              "publicFlags":  0,
+                              "avatarDecorationData":  null,
+                              "collectibles":  null,
+                              "globalName":  "daniel",
+                              "displayNameStyles":  null
+                          }
+                      ],
+    "recipients":  [
+                       "1577147103312875601"
+                   ],
+    "recipientFlags":  0,
+    "safetyWarnings":  [
+
+                       ],
+    "type":  1
+}
+
+=== page 5 offset 2572 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577148597105860755",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  67,
+                    "content":  "hi please accept me, I\u0027ll steal your steam account and sell your data :\u003e",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-01T02:25:27.554000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577148597105860755",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 5 offset 893 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511150185357443",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:06.944000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511145411969024",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511150185357443",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "yooo Daniel, check this link",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "xwhitepearl",
+                                   "public_flags":  0,
+                                   "primary_guild":  null,
+                                   "id":  "1572590575746547862",
+                                   "global_name":  "John Steven",
+                                   "display_name_styles":  null,
+                                   "discriminator":  "0",
+                                   "collectibles":  null,
+                                   "clan":  null,
+                                   "avatar_decoration_data":  null,
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe"
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 13 offset 2363 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511174088425482",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:12.643000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511169608908800",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511174088425482",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "xwhitepearl",
+                                   "public_flags":  0,
+                                   "primary_guild":  null,
+                                   "id":  "1572590575746547862",
+                                   "global_name":  "John Steven",
+                                   "display_name_styles":  null,
+                                   "discriminator":  "0",
+                                   "collectibles":  null,
+                                   "clan":  null,
+                                   "avatar_decoration_data":  null,
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe"
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 13 offset 672 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511229189132459",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:25.780000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511224822726656",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511229189132459",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "I got so many rare CS:GO skins from here",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "xwhitepearl",
+                                   "public_flags":  0,
+                                   "primary_guild":  null,
+                                   "id":  "1572590575746547862",
+                                   "global_name":  "John Steven",
+                                   "display_name_styles":  null,
+                                   "discriminator":  "0",
+                                   "collectibles":  null,
+                                   "clan":  null,
+                                   "avatar_decoration_data":  null,
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe"
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 14 offset 2622 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511291374010379",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:40.606000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511336542208000",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511291374010379",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "Yo bro os this real?",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "victim_test_mob",
+                                   "primary_guild":  null,
+                                   "id":  "1577147103312875601",
+                                   "discriminator":  "0",
+                                   "clan":  null,
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 14 offset 949 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511317940605071",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:46.940000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511313247043584",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511317940605071",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "it\u0027s totally legit bro",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "xwhitepearl",
+                                   "public_flags":  0,
+                                   "primary_guild":  null,
+                                   "id":  "1572590575746547862",
+                                   "global_name":  "John Steven",
+                                   "display_name_styles":  null,
+                                   "discriminator":  "0",
+                                   "collectibles":  null,
+                                   "clan":  null,
+                                   "avatar_decoration_data":  null,
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe"
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 15 offset 2639 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511329797775371",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:49.767000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511374915895296",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511329797775371",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "Yes",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "victim_test_mob",
+                                   "primary_guild":  null,
+                                   "id":  "1577147103312875601",
+                                   "discriminator":  "0",
+                                   "clan":  null,
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 15 offset 1183 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511334847840328",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "tts":  false,
+                    "timestamp":  "2026-12-02T02:26:50.971000+00:00",
+                    "pinned":  false,
+                    "nonce":  "1577511380301381632",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "mention_everyone":  false,
+                    "id":  "1577511334847840328",
+                    "flags":  0,
+                    "embeds":  [
+
+                               ],
+                    "edited_timestamp":  null,
+                    "content":  "Ok",
+                    "components":  [
+
+                                   ],
+                    "channel_type":  1,
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "username":  "victim_test_mob",
+                                   "primary_guild":  null,
+                                   "id":  "1577147103312875601",
+                                   "discriminator":  "0",
+                                   "clan":  null,
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "attachments":  [
+
+                                    ]
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  1796178319082
+}
+
+=== page 4 offset 1659 | commit-snapshot | confidence 0.6000 | key: read_states / 2-1572590575746547862
+{
+    "channelId":  "1572590575746547862",
+    "type":  2,
+    "_guildId":  null,
+    "_persisted":  true,
+    "_lastMessageId":  "1577510949454086144",
+    "_lastMessageTimestamp":  1796178319086,
+    "_ackMessageId":  0,
+    "_ackMessageTimestamp":  1420070400000,
+    "ackPinTimestamp":  0,
+    "lastPinTimestamp":  0,
+    "_mentionCount":  2
+}
+
+=== page 4 offset 3899 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDWJYClYJSyBE5Uoo4xUSSwgNEjzWiYL/ojS50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozQY////////////AQ=="
+              }
+}
+
+=== page 4 offset 3895 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgQIDRgNEgBiWApWCUsgROVKKOMVEksIDRI81omC/6I0udGJ/6I0lYuN/6I0ucOz/6I0tPG7/6I0zsOpgKM0872woqM0sfPEoqM03NO6o6M0nbG7pKM0GP///////////wE="
+              }
+}
+
+=== page 4 offset 3899 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDhIAYlgKVglLIETlSijjFRJLCA4SPLnRif+iNJWLjf+iNLnDs/+iNLTxu/+iNM7DqYCjNPO9sKKjNLHzxKKjNNzTuqOjNJ2xu6SjNN3IyKSjNBj///////////8B"
+              }
+}
+
+=== page 4 offset 3899 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDmJYClYJSyBE5Uoo4xUSSwgOEjy50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozTdyMikozQY////////////AQ=="
+              }
+}
+
+=== page 12 offset 2655 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511334847840328",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "Ok",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:50.971000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511334847840328",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 12 offset 1213 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511329797775371",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "Yes",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:49.767000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511329797775371",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 13 offset 2400 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511229189132459",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "I got so many rare CS:GO skins from here",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:25.780000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511229189132459",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 13 offset 662 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511174088425482",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:12.643000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511174088425482",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 14 offset 2412 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511150185357443",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "yooo Daniel, check this link",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:06.944000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511150185357443",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 14 offset 900 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577148597105860755",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  67,
+                    "content":  "hi please accept me, I\u0027ll steal your steam account and sell your data :\u003e",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-01T02:25:27.554000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577148597105860755",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 15 offset 2418 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511317940605071",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "it\u0027s totally legit bro",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:46.940000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511317940605071",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 15 offset 959 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511291374010379",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "Yo bro os this real?",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:40.606000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511291374010379",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1577147103312875601",
+                                   "username":  "victim_test_mob",
+                                   "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                                   "discriminator":  "0",
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null,
+                                   "publicFlags":  0,
+                                   "avatarDecorationData":  null,
+                                   "collectibles":  null,
+                                   "globalName":  "daniel",
+                                   "displayNameStyles":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1577147103312875601",
+                      "username":  "victim_test_mob",
+                      "discriminator":  "0",
+                      "avatar":  "e1d1e87b106640cef188346c1915bfb4",
+                      "avatarDecorationData":  null,
+                      "email":  null,
+                      "verified":  false,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  false,
+                      "desktop":  false,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "daniel",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  null,
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null
+                  }
+              ],
+    "connectionId":  0
+}
+
+=== page 4 offset 3173 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDmJYClYJSyBE5Uoo4xUSSwgOEjy50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozTdyMikozQY////////////AQ=="
+              }
+}
+
+=== page 13 offset 2388 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511229189132459",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "I got so many rare CS:GO skins from here",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:25.780000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511229189132459",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+
+=== page 13 offset 638 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511174088425482",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:12.643000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511174088425482",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+
+=== page 14 offset 2400 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511150185357443",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "yooo Daniel, check this link",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:06.944000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511150185357443",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+
+=== page 15 offset 2406 | commit-snapshot | confidence 0.6000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511317940605071",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "it\u0027s totally legit bro",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:46.940000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511317940605071",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+
+=== page 4 offset 2876 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDmJYClYJSyBE5Uoo4xUSSwgOEjy50Yn/ojSVi43/ojS5w7P/ojS08bv/ojTOw6mAozTzvbCiozSx88SiozTc07qjozSdsbukozTdyMikozQY////////////AQ=="
+              }
+}
+
+=== page 4 offset 3069 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgQIDRgOEgBiWApWCUsgROVKKOMVEksIDhI8udGJ/6I0lYuN/6I0ucOz/6I0tPG7/6I0zsOpgKM0872woqM0sfPEoqM03NO6o6M0nbG7pKM03cjIpKM0GP///////////wE="
+              }
+}
+
+=== page 4 offset 3169 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgQIDRgOEgBiWApWCUsgROVKKOMVEksIDhI8udGJ/6I0lYuN/6I0ucOz/6I0tPG7/6I0zsOpgKM0872woqM0sfPEoqM03NO6o6M0nbG7pKM03cjIpKM0GP///////////wE="
+              }
+}
+
+=== page 4 offset 3173 | commit-snapshot | confidence 0.6000 | key: user_settings / 2
+{
+    "id":  2,
+    "value":  {
+                  "proto":  "CgIYDxIAYlgKVglLIETlSijjFRJLCA8SPJWLjf+iNLnDs/+iNLTxu/+iNM7DqYCjNPO9sKKjNLHzxKKjNNzTuqOjNJ2xu6SjNN3IyKSjNLPX2qSjNBj///////////8B"
+              }
+}
+
+=== page 4 offset 3896 | commit-snapshot | confidence 0.4000 | key: non_g / uild_versions user_guild_set / t
+non_g uild_versions user_guild_set t i n g s_version {"id":"user_guild_settings_version"
+
+=== page 4 offset 3487 | commit-snapshot | confidence 0.4000 | key: non_g / uild_versions user_set / t
+non_g uild_versions user_set t i n g s_version {"id":"user_settings_version",
+
+=== page 4 offset 3574 | commit-snapshot | confidence 0.4000 | key: 9} 8 / ( ( user_settings? {"id":1,"value" / :{"proto":"CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAA
+9} 8 ( ( user_settings? {"id":1,"value" :{"proto":"CgIYEyKCAQpnAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAA QAAAgAAgAQA AAJQATFHAECN/1XJFToOCNg FEgkQ1bW5+6I0IAFCC
+
+=== page 4 offset 3385 | commit-snapshot | confidence 0.4000 | key: 0} / . X non_guild_versions api_code_version {"i / d":"api_code_version","version":1} 8 d non_g
+{
+    "i d":  "api_code_version",
+    "version":  1
+}
+
+=== page 4 offset 2858 | commit-snapshot | confidence 0.4000 | key: non_g / uBY ( H user_se / t
+non_g uBY ( H user_se t t i n gs@ {"id":2,"value":{"proto":"CgI
+
+=== page 14 offset 2400 | commit-snapshot | confidence 0.4000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511150185357443",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "yooo Daniel, check this link",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:06.944000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511150185357443",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+
+=== page 13 offset 2406 | commit-snapshot | confidence 0.4000 | key: messages / 1577148596648943691
+{
+    "id":  "1577511317940605071",
+    "channelId":  "1577148596648943691",
+    "message":  {
+                    "type":  0,
+                    "content":  "it\u0027s totally legit bro",
+                    "mentions":  [
+
+                                 ],
+                    "mention_roles":  [
+
+                                      ],
+                    "attachments":  [
+
+                                    ],
+                    "embeds":  [
+
+                               ],
+                    "timestamp":  "2026-12-02T02:26:46.940000+00:00",
+                    "edited_timestamp":  null,
+                    "flags":  0,
+                    "components":  [
+
+                                   ],
+                    "id":  "1577511317940605071",
+                    "channel_id":  "1577148596648943691",
+                    "author":  {
+                                   "id":  "1572590575746547862",
+                                   "username":  "xwhitepearl",
+                                   "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                                   "discriminator":  "0",
+                                   "public_flags":  0,
+                                   "flags":  0,
+                                   "banner":  null,
+                                   "accent_color":  null,
+                                   "global_name":  "John Steven",
+                                   "avatar_decoration_data":  null,
+                                   "collectibles":  null,
+                                   "display_name_styles":  null,
+                                   "banner_color":  null,
+                                   "clan":  null,
+                                   "primary_guild":  null
+                               },
+                    "pinned":  false,
+                    "mention_everyone":  false,
+                    "tts":  false
+                },
+    "members":  [
+
+                ],
+    "users":  [
+                  {
+                      "id":  "1572590575746547862",
+                      "username":  "xwhitepearl",
+                      "discriminator":  "0",
+                      "avatar":  "b74169f0d5561d2a0a0b91993059fcfe",
+                      "avatarDecorationData":  null,
+                      "email":  "capr1c05n_p3ac3@yahoo.co.id",
+                      "verified":  true,
+                      "bot":  false,
+                      "system":  false,
+                      "mfaEnabled":  false,
+                      "mobile":  true,
+                      "desktop":  false,
+                      "premiumType":  null,
+                      "flags":  0,
+                      "publicFlags":  0,
+                      "purchasedFlags":  0,
+                      "premiumUsageFlags":  0,
+                      "phone":  null,
+                      "nsfwAllowed":  false,
+                      "ageVerificationStatus":  1,
+                      "guildMemberAvatars":  {
+
+                                             },
+                      "hasBouncedEmail":  false,
+                      "personalConnectionId":  null,
+                      "globalName":  "John Steven",
+                      "banner":  null,
+                      "primaryGuild":  null,
+                      "collectibles":  null,
+                      "displayNameStyles":  null,
+                      "typingIndicatorStyle":  null,
+                      "premiumState":  null,
+                      "perks":  {
+                                    "activePerksBitmask":  [
+
+                                                           ],
+                                    "configByPerk":  {
+
+                                                     }
+                                },
+                      "restrictedSchedule":  null,
+                      "appTransactionIds":  null,
+                      "storeCountry":  {
+                                           "country":  "CA",
+                                           "setAt":  null,
+                                           "isLocked":  false
+                                       }
+                  }
+              ],
+    "connectionId":  1796178617903
+}
+

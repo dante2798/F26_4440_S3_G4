@@ -1,0 +1,224 @@
+<!doctype html><html><head><meta charset='utf-8'><title>G4 Forensic Report</title><style>body{font-family:Arial,sans-serif;margin:24px;max-width:1300px} h1,h2{color:#1F4E79} h3{color:#2F5496}table{border-collapse:collapse;width:100%;font-size:13px;margin-bottom:12px}th{background:#2F5496;color:#fff;text-align:left;padding:5px} td{padding:4px;border-bottom:1px solid #ddd}.small{color:#666}</style></head><body>
+<h1>G4 Case 001 - Steam account takeover</h1><p class='small'>All times are UTC. Red rows: attacker. Green rows: victim.</p>
+<h2>1. Case summary</h2>
+<p>The victim reported that their Steam account was taken over after receiving a &#x27;free skins&#x27; link on Discord. The victim&#x27;s phone and the attacker&#x27;s phone were acquired with verified SHA-256 hashes and analysed with different tools. All accounts and credentials are test data created for this project, and the phishing page is a public practice login page used as a stand-in.</p>
+<p>Events in the case: 1243, from 2026-12-01 02:25:27 to 2026-12-02 03:18:03 UTC (30 minutes before the first and after the last action on the attacker&#x27;s phone).</p>
+<table><tr><th>Item</th><th>Value</th></tr>
+<tr><td>Attacker&#x27;s Discord account</td><td>xwhitepearl</td></tr>
+<tr><td>Victim&#x27;s Discord account</td><td>victim_test_mob</td></tr>
+<tr><td>Phishing link</td><td>https://the-internet.herokuapp.com/login</td></tr>
+</table>
+<h2>2. Tools used</h2>
+<p>Victim&#x27;s phone (Daniel): ALEAPP, run on the full verified extraction of the phone. It was used for Discord, Firefox and Joplin.</p>
+<p>Attacker&#x27;s phone (Steven): SQLite4N6 and Search-RawText to recover deleted Discord messages, sqlite3 for the Discord telemetry (logins, sent and deleted messages) and steam_findings.py for the Steam app.</p>
+<table><tr><th>Phone</th><th>App</th><th>Tool</th><th>Records in the case</th></tr>
+<tr><td>attacker&#x27;s phone</td><td>Discord</td><td>SQLite4N6</td><td>8</td></tr>
+<tr><td>attacker&#x27;s phone</td><td>Discord</td><td>Search-RawText</td><td>8</td></tr>
+<tr><td>attacker&#x27;s phone</td><td>Discord</td><td>sqlite3</td><td>40</td></tr>
+<tr><td>attacker&#x27;s phone</td><td>Steam</td><td>decode_webview_cache.py</td><td>1</td></tr>
+<tr><td>attacker&#x27;s phone</td><td>Steam</td><td>log file</td><td>8</td></tr>
+<tr><td>attacker&#x27;s phone</td><td>Steam</td><td>sqlite3</td><td>2</td></tr>
+<tr><td>victim&#x27;s phone</td><td>Discord</td><td>ALEAPP</td><td>11</td></tr>
+<tr><td>victim&#x27;s phone</td><td>Firefox</td><td>ALEAPP</td><td>1159</td></tr>
+<tr><td>victim&#x27;s phone</td><td>Joplin</td><td>ALEAPP</td><td>14</td></tr>
+</table>
+<h2>3. Discord conversation (victim&#x27;s phone, ALEAPP)</h2>
+<p>This reconstruction of the Discord conversation is taken from the ALEAPP results of the victim&#x27;s phone, because in our tests ALEAPP showed the conversation most completely and correctly: the sender of each message and its direction (incoming or outgoing) come from Discord&#x27;s own data.</p>
+<p>8 messages: 4 from the attacker and 4 from the victim.</p>
+<p>Notification history: at 2026-12-01 04:39:48 UTC the victim&#x27;s phone showed the Discord notification &#x27;John Steven (xwhitepearl) | Ha enviado una solicitud de amistad.&#x27;.</p>
+<p>Notification history: at 2026-12-02 01:15:38 UTC the victim&#x27;s phone showed the Discord notification &#x27;John Steven | hi daniel&#x27;.</p>
+<p>Notification history: at 2026-12-02 02:26:19 UTC the victim&#x27;s phone showed the Discord notification &#x27;John Steven | yooo Daniel, check this link&#x27;.</p>
+<h3>Full conversation</h3>
+<table><tr><th>Date</th><th>Time (UTC)</th><th>From</th><th>Account</th><th>Message</th></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01</td><td>02:25:27</td><td>victim</td><td>victim_test_mob</td><td>hi please accept me, I&#x27;ll steal your steam account and sell your data :&gt;</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02</td><td>02:26:06</td><td>attacker</td><td>xwhitepearl</td><td>yooo Daniel, check this link</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02</td><td>02:26:12</td><td>attacker</td><td>xwhitepearl</td><td>Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02</td><td>02:26:25</td><td>attacker</td><td>xwhitepearl</td><td>I got so many rare CS:GO skins from here</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02</td><td>02:26:40</td><td>victim</td><td>victim_test_mob</td><td>Yo bro os this real?</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02</td><td>02:26:46</td><td>attacker</td><td>xwhitepearl</td><td>it&#x27;s totally legit bro</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02</td><td>02:26:49</td><td>victim</td><td>victim_test_mob</td><td>Yes</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02</td><td>02:26:50</td><td>victim</td><td>victim_test_mob</td><td>Ok</td></tr>
+</table>
+<h3>Messages sent by the attacker</h3>
+<table><tr><th>Date</th><th>Time (UTC)</th><th>Account</th><th>Message</th></tr>
+<tr><td>2026-12-02</td><td>02:26:06</td><td>xwhitepearl</td><td>yooo Daniel, check this link</td></tr>
+<tr><td>2026-12-02</td><td>02:26:12</td><td>xwhitepearl</td><td>Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login</td></tr>
+<tr><td>2026-12-02</td><td>02:26:25</td><td>xwhitepearl</td><td>I got so many rare CS:GO skins from here</td></tr>
+<tr><td>2026-12-02</td><td>02:26:46</td><td>xwhitepearl</td><td>it&#x27;s totally legit bro</td></tr>
+</table>
+<h3>Messages sent by the victim</h3>
+<table><tr><th>Date</th><th>Time (UTC)</th><th>Account</th><th>Message</th></tr>
+<tr><td>2026-12-01</td><td>02:25:27</td><td>victim_test_mob</td><td>hi please accept me, I&#x27;ll steal your steam account and sell your data :&gt;</td></tr>
+<tr><td>2026-12-02</td><td>02:26:40</td><td>victim_test_mob</td><td>Yo bro os this real?</td></tr>
+<tr><td>2026-12-02</td><td>02:26:49</td><td>victim_test_mob</td><td>Yes</td></tr>
+<tr><td>2026-12-02</td><td>02:26:50</td><td>victim_test_mob</td><td>Ok</td></tr>
+</table>
+<h3>Messages recovered only on the attacker&#x27;s phone</h3>
+<p>None: every message recovered on the attacker&#x27;s phone is also in the conversation above.</p>
+<h2>4. Firefox - victim&#x27;s phone (ALEAPP)</h2>
+<p>2 visits to the phishing domain the-internet.herokuapp.com, the first at 2026-12-02 02:27:08 UTC. It is not a Steam domain, which is how a phishing page looks in the browser history.</p>
+<p>The first visit has the type TRANSITION_LINK: the page was opened from a link (the Discord message), not typed by the victim.</p>
+<p>Form history: at 2026-12-02 02:27:37 UTC the victim typed &#x27;xwhitepearl&#x27; in a form field named &#x27;username&#x27;.</p>
+<p>At 2026-12-02 02:27:37 UTC Firefox gave the-internet.herokuapp.com the permission &#x27;highValueIsLoggedIn&#x27;. Firefox adds it when a password is submitted in a login form, so the victim sent credentials on the phishing page.</p>
+<p>The password itself is not in these results: Firefox keeps saved logins in logins2.sqlite, which ALEAPP does not parse.</p>
+<table><tr><th>Time (UTC)</th><th>Event</th><th>Details</th></tr>
+<tr><td>2026-12-02 02:27:08</td><td>url_visited</td><td>https://the-internet.herokuapp.com/login | TRANSITION_LINK</td></tr>
+<tr><td>2026-12-02 02:27:09</td><td>cookie_created</td><td>.the-internet.herokuapp.com optimizelySegments</td></tr>
+<tr><td>2026-12-02 02:27:09</td><td>cookie_created</td><td>.the-internet.herokuapp.com optimizelyBuckets</td></tr>
+<tr><td>2026-12-02 02:27:09</td><td>cookie_created</td><td>.the-internet.herokuapp.com optimizelyEndUserId</td></tr>
+<tr><td>2026-12-02 02:27:31</td><td>cookie_created</td><td>.the-internet.herokuapp.com optimizelyPendingLogEvents</td></tr>
+<tr><td>2026-12-02 02:27:31</td><td>site_permission</td><td>https://the-internet.herokuapp.com | storageAccessAPI</td></tr>
+<tr><td>2026-12-02 02:27:37</td><td>form_typed</td><td>username | xwhitepearl</td></tr>
+<tr><td>2026-12-02 02:27:37</td><td>site_permission</td><td>https://the-internet.herokuapp.com | highValueIsLoggedIn</td></tr>
+<tr><td>2026-12-02 02:27:38</td><td>url_visited</td><td>https://the-internet.herokuapp.com/login | TRANSITION_RELOAD</td></tr>
+<tr><td>2026-12-02 03:17:59</td><td>page_cached</td><td>https://the-internet.herokuapp.com/login | text/html</td></tr>
+</table>
+<h2>5. Steam - attacker&#x27;s phone (Steven&#x27;s tools)</h2>
+<p>Logged in: at 2026-12-02 02:33:39 UTC the Steam app started a new login session (it cleared the old cookies because the account changed).</p>
+<p>Logged in: at 2026-12-02 02:55:10 UTC the Steam app started a new login session (it cleared the old cookies because the account changed).</p>
+<p>Account used: logged-in session stored in AuthContext_1 (xwhitepearl); refresh and access tokens present, values not read.</p>
+<table><tr><th>Time (UTC)</th><th>Event</th><th>Details</th><th>Tool</th></tr>
+<tr><td>2026-12-02 02:29:14</td><td>profile_edit_page_opened</td><td>Steam profile edit page was loaded (cached)</td><td>decode_webview_cache.py</td></tr>
+<tr><td>2026-12-02 02:33:39</td><td>steam_auth_changed</td><td>Clearing cookies (auth changed)</td><td>log file</td></tr>
+<tr><td>2026-12-02 02:33:44</td><td>profile_name_logged</td><td>profile name HACKED Cat 007</td><td>log file</td></tr>
+<tr><td>2026-12-02 02:55:10</td><td>steam_auth_changed</td><td>Clearing cookies (auth changed)</td><td>log file</td></tr>
+<tr><td>2026-12-02 02:55:10</td><td>login_cookie_set</td><td>steamLoginSecure login cookie set for 7 Steam sites</td><td>sqlite3</td></tr>
+<tr><td>2026-12-02 02:55:11</td><td>account_in_storage</td><td>logged-in session stored in AuthContext_1 (xwhitepearl); refresh and access tokens present, values not read</td><td>sqlite3</td></tr>
+</table>
+<h2>6. Joplin - victim&#x27;s phone (ALEAPP)</h2>
+<p>Joplin was analysed because the victim kept credentials in it.</p>
+<p>The note &#x27;steam login&#x27; (created 2026-12-01 22:57:58 UTC) contains credentials.</p>
+<table><tr><th>Time (UTC)</th><th>Event</th><th>Details</th></tr>
+<tr><td>2026-12-01 22:55:41</td><td>notebook_created</td><td>Welcome!</td></tr>
+<tr><td>2026-12-01 22:55:41</td><td>note_created</td><td>5. Joplin Privacy Policy | # Joplin Privacy Policy
+
+The Joplin applications, including the Android, iOS, Windows, macOS and Linux applications, do not send any data to any servi</td></tr>
+<tr><td>2026-12-01 22:55:42</td><td>note_created</td><td>1. Welcome to Joplin! | # Welcome to Joplin!
+
+Joplin is a free, open source note taking and to-do application, which helps you write and organise your notes, and synchronise </td></tr>
+<tr><td>2026-12-01 22:55:42</td><td>note_created</td><td>2. Importing and exporting notes | # Importing and exporting notes
+
+## Importing from Evernote
+
+Joplin can import complete Evernote notebooks, as well as notes, tags, images, attached f</td></tr>
+<tr><td>2026-12-01 22:55:42</td><td>note_created</td><td>3. Synchronising your notes | # Synchronising your notes
+
+Joplin allows you to synchronise your data using various file hosting services. The supported cloud services are the follo</td></tr>
+<tr><td>2026-12-01 22:55:42</td><td>note_created</td><td>4. Tips | # Tips
+
+The first few notes should have given you an overview of the main functionalities of Joplin, but there&#x27;s more it can do. See below for some of</td></tr>
+<tr><td>2026-12-01 22:56:41</td><td>notebook_created</td><td>personal</td></tr>
+<tr><td>2026-12-01 22:56:59</td><td>note_created</td><td>Shopping list | - Milk
+- Bread
+- Coffee
+- Headphones (check price)</td></tr>
+<tr><td>2026-12-01 22:57:08</td><td>note_updated</td><td>Shopping list | - Milk
+- Bread
+- Coffee
+- Headphones (check price)</td></tr>
+<tr><td>2026-12-01 22:57:12</td><td>note_created</td><td>CSIS 4440 - to do | - Record the final project video
+- Finish the final report
+- Demo on Dec 4</td></tr>
+<tr><td>2026-12-01 22:57:32</td><td>note_updated</td><td>CSIS 4440 - to do | - Record the final project video
+- Finish the final report
+- Demo on Dec 4</td></tr>
+<tr><td>2026-12-01 22:57:53</td><td>notebook_created</td><td>passwords</td></tr>
+<tr><td>2026-12-01 22:57:58</td><td>note_created</td><td>steam login | Steam account
+user: xwhitepearl
+pass:3Y3glasses35!</td></tr>
+<tr><td>2026-12-01 22:58:34</td><td>note_updated</td><td>steam login | Steam account
+user: xwhitepearl
+pass:3Y3glasses35!</td></tr>
+</table>
+<h2>7. Messages deleted by the attacker</h2>
+<p>The Discord telemetry on the attacker&#x27;s phone (sqlite3) records 4 message deletions, between 2026-12-02 02:30:26 and 2026-12-02 02:30:42 UTC.</p>
+<table><tr><th>Time (UTC)</th><th>Action</th><th>Request</th></tr>
+<tr><td>2026-12-02 02:30:26</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td></tr>
+<tr><td>2026-12-02 02:30:31</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td></tr>
+<tr><td>2026-12-02 02:30:37</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td></tr>
+<tr><td>2026-12-02 02:30:42</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td></tr>
+</table>
+<h2>8. Timeline of key events (both phones)</h2>
+<table><tr><th>Time (UTC)</th><th>Phone</th><th>Done by</th><th>App</th><th>Event</th><th>Details</th><th>Tool</th></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 02:25:27</td><td>attacker</td><td>victim</td><td>Discord</td><td>message</td><td>victim_test_mob: hi please accept me, I&#x27;ll steal your steam account and sell your data :&gt;</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 04:39:48</td><td>victim</td><td>victim</td><td>Discord</td><td>notification</td><td>John Steven (xwhitepearl) | Ha enviado una solicitud de amistad.</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:41</td><td>victim</td><td>victim</td><td>Joplin</td><td>notebook_created</td><td>Welcome!</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:41</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>5. Joplin Privacy Policy | # Joplin Privacy Policy
+
+The Joplin applications, including the Android, iOS, Windows, macOS and Linux applications, do not send any data to any servi</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:42</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>1. Welcome to Joplin! | # Welcome to Joplin!
+
+Joplin is a free, open source note taking and to-do application, which helps you write and organise your notes, and synchronise </td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:42</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>2. Importing and exporting notes | # Importing and exporting notes
+
+## Importing from Evernote
+
+Joplin can import complete Evernote notebooks, as well as notes, tags, images, attached f</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:42</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>3. Synchronising your notes | # Synchronising your notes
+
+Joplin allows you to synchronise your data using various file hosting services. The supported cloud services are the follo</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:55:42</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>4. Tips | # Tips
+
+The first few notes should have given you an overview of the main functionalities of Joplin, but there&#x27;s more it can do. See below for some of</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:56:41</td><td>victim</td><td>victim</td><td>Joplin</td><td>notebook_created</td><td>personal</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:56:59</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>Shopping list | - Milk
+- Bread
+- Coffee
+- Headphones (check price)</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:57:08</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_updated</td><td>Shopping list | - Milk
+- Bread
+- Coffee
+- Headphones (check price)</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:57:12</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>CSIS 4440 - to do | - Record the final project video
+- Finish the final report
+- Demo on Dec 4</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:57:32</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_updated</td><td>CSIS 4440 - to do | - Record the final project video
+- Finish the final report
+- Demo on Dec 4</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:57:53</td><td>victim</td><td>victim</td><td>Joplin</td><td>notebook_created</td><td>passwords</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:57:58</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_created</td><td>steam login | Steam account
+user: xwhitepearl
+pass:3Y3glasses35!</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-01 22:58:34</td><td>victim</td><td>victim</td><td>Joplin</td><td>note_updated</td><td>steam login | Steam account
+user: xwhitepearl
+pass:3Y3glasses35!</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 01:15:38</td><td>victim</td><td>victim</td><td>Discord</td><td>notification</td><td>John Steven | hi daniel</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:07</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.bbc.com/news/technology | TRANSITION_REDIRECT_TEMPORARY</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:07</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.bbc.com/technology | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:27</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://en.wikipedia.org/wiki/Counter-Strike_2 | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:40</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.google.com/search?client=firefox-b-m&amp;q=best%20free%20games%202026 | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:40</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.google.com/search?client=firefox-b-m&amp;q=best%20free%20games%202026&amp;sei=bYAPa6yhBbf20PEPhdSe8Ac | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:47</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.google.com/search?client=firefox-b-m&amp;q=best%20free%20games%202026&amp;sei=bYAPa6yhBbf20PEPhdSe8Ac | TRANSITION_RELOAD</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:50</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.google.com/url?sa=t&amp;source=web&amp;cd=&amp;ved=2ahUKEwjF3dHO1LOYAxUrDTQIHRgxPcsQFnoECEkQAQ&amp;url=CAES0wEBxCJF16aQZzf0uGcaEIedXWv3UmJ0CYDDt17xmBRVdpfrYFbZjPHyIifWBg79Gk-bkUIi0CwnoRHIsZIvMyZGytFwA9jYoJwZSnx1haOBDu5srRW4ySCSSWtV1YBQ8r9fYUP9F1DdUx8-o_SmNfLs9WN0SZMVTeJ5DW7FvFiC3PEEl5-_SMhDUEGDu-lN2I5cCuYzJV5qlH_YjBRgUk1QRlzdbvnPSBPxLF3GAJ4_JEfMAC8TR_QVwxj8Q_2GzR54jBUDGdGxd4rD5ePGzPIkoddd&amp;uoh=2&amp;gsessionid=JwwYPny2El4BjyljB6kiHosPrmvOi_HS1oLIeGYLfK9og2u0WRezOQ&amp;usg=AOvVaw0AWuGhjWnb1LZFDh9S33lT&amp;opi=89978449 | TRANSITION_REDIRECT_TEMPORARY</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:20:51</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://www.playstation.com/en-us/editorial/great-free-to-play-games-on-playstation-4/?srsltid=AY6E963976R3204hKz2OYw_DCPIGiQEpryvsczby_kPxAn2e8Sty7dFc | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:20:55</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Logged in</td><td>POST https://discord.com/api/v#/auth/login -&gt; 400</td><td>sqlite3</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:21:05</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://store.steampowered.com/ | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:21:10</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Logged in</td><td>POST https://discord.com/api/v#/auth/login -&gt; 400</td><td>sqlite3</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:21:14</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://store.steampowered.com/ | TRANSITION_RELOAD</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:21:28</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Logged in</td><td>POST https://discord.com/api/v#/auth/login -&gt; 200</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:26:06</td><td>attacker</td><td>attacker</td><td>Discord</td><td>message</td><td>xwhitepearl: yooo Daniel, check this link</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:26:12</td><td>attacker</td><td>attacker</td><td>Discord</td><td>message</td><td>xwhitepearl: Free Steam skins! Log in with Steam here: https://the-internet.herokuapp.com/login</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:26:19</td><td>victim</td><td>victim</td><td>Discord</td><td>notification</td><td>John Steven | yooo Daniel, check this link</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:26:25</td><td>attacker</td><td>attacker</td><td>Discord</td><td>message</td><td>xwhitepearl: I got so many rare CS:GO skins from here</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:26:40</td><td>attacker</td><td>victim</td><td>Discord</td><td>message</td><td>victim_test_mob: Yo bro os this real?</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:26:46</td><td>attacker</td><td>attacker</td><td>Discord</td><td>message</td><td>xwhitepearl: it&#x27;s totally legit bro</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:26:49</td><td>attacker</td><td>victim</td><td>Discord</td><td>message</td><td>victim_test_mob: Yes</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:26:50</td><td>attacker</td><td>victim</td><td>Discord</td><td>message</td><td>victim_test_mob: Ok</td><td>SQLite4N6 + Search-RawText</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:27:08</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://the-internet.herokuapp.com/login | TRANSITION_LINK</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:27:31</td><td>victim</td><td>victim</td><td>Firefox</td><td>site_permission</td><td>https://the-internet.herokuapp.com | storageAccessAPI</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:27:37</td><td>victim</td><td>victim</td><td>Firefox</td><td>form_typed</td><td>username | xwhitepearl</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:27:37</td><td>victim</td><td>victim</td><td>Firefox</td><td>site_permission</td><td>https://the-internet.herokuapp.com | highValueIsLoggedIn</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 02:27:38</td><td>victim</td><td>victim</td><td>Firefox</td><td>url_visited</td><td>https://the-internet.herokuapp.com/login | TRANSITION_RELOAD</td><td>ALEAPP</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:29:14</td><td>attacker</td><td>attacker</td><td>Steam</td><td>profile_edit_page_opened</td><td>Steam profile edit page was loaded (cached)</td><td>decode_webview_cache.py</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:30:26</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:30:31</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:30:37</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:30:42</td><td>attacker</td><td>attacker</td><td>Discord</td><td>Deleted a message</td><td>DELETE https://discord.com/api/v#/channels/#/messages/# -&gt; 204</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:33:39</td><td>attacker</td><td>attacker</td><td>Steam</td><td>steam_auth_changed</td><td>Clearing cookies (auth changed)</td><td>log file</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:33:44</td><td>attacker</td><td>attacker</td><td>Steam</td><td>profile_name_logged</td><td>profile name HACKED Cat 007</td><td>log file</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:55:10</td><td>attacker</td><td>attacker</td><td>Steam</td><td>steam_auth_changed</td><td>Clearing cookies (auth changed)</td><td>log file</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:55:10</td><td>attacker</td><td>attacker</td><td>Steam</td><td>login_cookie_set</td><td>steamLoginSecure login cookie set for 7 Steam sites</td><td>sqlite3</td></tr>
+<tr style='background:rgb(253, 236, 234)'><td>2026-12-02 02:55:11</td><td>attacker</td><td>attacker</td><td>Steam</td><td>account_in_storage</td><td>logged-in session stored in AuthContext_1 (xwhitepearl); refresh and access tokens present, values not read</td><td>sqlite3</td></tr>
+<tr style='background:rgb(232, 245, 236)'><td>2026-12-02 03:17:59</td><td>victim</td><td>victim</td><td>Firefox</td><td>page_cached</td><td>https://the-internet.herokuapp.com/login | text/html</td><td>ALEAPP</td></tr>
+</table>
+</body></html>
